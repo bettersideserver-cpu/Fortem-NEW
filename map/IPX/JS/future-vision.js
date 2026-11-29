@@ -17,7 +17,7 @@
         const busy = event.detail.state === 'loading';
         button.setAttribute('aria-busy', String(busy));
         status.textContent = busy
-            ? (button.getAttribute('aria-pressed') === 'true' ? 'Loading future visionâ€¦' : 'Loading current viewâ€¦')
+            ? (button.getAttribute('aria-pressed') === 'true' ? 'Loading future vision...' : 'Loading current view...')
             : event.detail.state === 'error' ? 'Unable to play this view. Please try again.' : '';
     });
 })();

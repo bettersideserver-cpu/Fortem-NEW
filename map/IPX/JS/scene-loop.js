@@ -96,6 +96,13 @@
             hi.src = full;
         }
         try {
+            // A local page can play a neighboring MP4 directly through the media element.
+            if (window.location?.protocol === 'file:') {
+                video.src = source;
+                video.load();
+                await play();
+                return;
+            }
             const response = await fetch(source, { signal: abort.signal });
             if (!response.ok) throw new Error('Video unavailable');
             const blob = await response.blob();

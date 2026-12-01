@@ -5,6 +5,10 @@
         "bbq": {
                 "name": "BBQ Restaurant",
                 "image": "bbq"
+        },
+        "terrace": {
+                "name": "Terrace",
+                "image": "Terrace"
         }
 };
     // MANUAL HOTSPOTS: edit x/y angles in degrees and size for each marker.

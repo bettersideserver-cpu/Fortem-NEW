@@ -113,7 +113,7 @@
                 {
                         "label": "360° — Cafe — Balcony",
                         "target": "BG_10_Balcony",
-                        "x": 0.0,
+                        "x": 176.0,
                         "y": 0.0,
                         "size": 300.0
                 }

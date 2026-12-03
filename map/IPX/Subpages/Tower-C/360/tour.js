@@ -11,11 +11,11 @@
                 "image": "bakery"
         },
         "dessert": {
-                "name": "Dessert",
+                "name": "Desserts",
                 "image": "dessert"
         },
         "italian": {
-                "name": "Italian Food",
+                "name": "Italian",
                 "image": "italian"
         },
         "street": {
@@ -23,7 +23,7 @@
                 "image": "street"
         },
         "fine": {
-                "name": "Fine Dine",
+                "name": "Fine-Dine",
                 "image": "fine"
         },
         "fine_1": {
@@ -39,11 +39,11 @@
                 "image": "CG_24_Balcony"
         },
         "CG_23_Balcony": {
-                "name": "Dessert — Balcony",
+                "name": "Desserts — Balcony",
                 "image": "CG_23_Balcony"
         },
         "CG_22_Balcony": {
-                "name": "Italian Food — Balcony",
+                "name": "Italian — Balcony",
                 "image": "CG_22_Balcony"
         },
         "CG_21_Balcony": {
@@ -51,7 +51,7 @@
                 "image": "CG_21_Balcony"
         },
         "CG_20_Balcony": {
-                "name": "Fine Dine — Balcony",
+                "name": "Fine-Dine — Balcony",
                 "image": "CG_20_Balcony"
         },
         "CG_19_Balcony": {
@@ -87,7 +87,7 @@
         ],
         "dessert": [
                 {
-                        "label": "360° — Dessert — Balcony",
+                        "label": "360° — Desserts — Balcony",
                         "target": "CG_23_Balcony",
                         "x": 0.0,
                         "y": 0.0,
@@ -96,7 +96,7 @@
         ],
         "italian": [
                 {
-                        "label": "360° — Italian Food — Balcony",
+                        "label": "360° — Italian — Balcony",
                         "target": "CG_22_Balcony",
                         "x": 0.0,
                         "y": 0.0,
@@ -114,7 +114,7 @@
         ],
         "fine": [
                 {
-                        "label": "360° — Fine Dine — Balcony",
+                        "label": "360° — Fine-Dine — Balcony",
                         "target": "CG_20_Balcony",
                         "x": 0.0,
                         "y": 0.0,
@@ -150,7 +150,7 @@
         ],
         "CG_23_Balcony": [
                 {
-                        "label": "360° — Dessert",
+                        "label": "360° — Desserts",
                         "target": "dessert",
                         "x": -5.0,
                         "y": 0.0,
@@ -159,7 +159,7 @@
         ],
         "CG_22_Balcony": [
                 {
-                        "label": "360° — Italian Food",
+                        "label": "360° — Italian",
                         "target": "italian",
                         "x": 5.0,
                         "y": 0.0,
@@ -177,7 +177,7 @@
         ],
         "CG_20_Balcony": [
                 {
-                        "label": "360° — Fine Dine",
+                        "label": "360° — Fine-Dine",
                         "target": "fine",
                         "x": 0.0,
                         "y": 0.0,

@@ -2,6 +2,11 @@
 (() => {
     'use strict';
     const scenes = {
+        "Sitting_Area_View": {
+            "name": "Sitting Area",
+            "image": "Sitting_Area_View",
+            "imageDirectory": "../../Tower-B/360/images"
+        },
         "restaurant": {
                 "name": "Restaurant",
                 "image": "restaurant"
@@ -117,14 +122,15 @@
     viewer.camera.updateProjectionMatrix();
     const panoramas = {};
     for (const [key, scene] of Object.entries(scenes)) {
-        const panorama = new PANOLENS.ImagePanorama(`images/${scene.image}.webp`);
+        const imagePath = `${scene.imageDirectory || "images"}/${scene.image}`;
+        const panorama = new PANOLENS.ImagePanorama(`${imagePath}.webp`);
         panorama.fadeDuration = 400;
         let usingJpg = false;
         let upgrading = false;
         panorama.addEventListener('error', () => {
             if (!usingJpg) {
                 usingJpg = true;
-                panorama.load(`images/${scene.image}.jpg`);
+                panorama.load(`${imagePath}.jpg`);
             } else if (currentRoom === key) {
                 showStatus(`${scene.name} could not load. Please choose another view or reload.`);
             }
@@ -133,7 +139,7 @@
             if (currentRoom === key) showStatus('');
             if (usingJpg || upgrading) return;
             upgrading = true;
-            new THREE.TextureLoader().load(`images/${scene.image}.jpg`, texture => {
+            new THREE.TextureLoader().load(`${imagePath}.jpg`, texture => {
                 if (!panorama.material) { texture.dispose(); return; }
                 const preview = panorama.material.map;
                 if (preview) {

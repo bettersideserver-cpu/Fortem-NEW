@@ -2,12 +2,16 @@
 (() => {
     'use strict';
     const scenes = {
+        "Sitting_Area_View": {
+            "name": "Sitting Area",
+            "image": "Sitting_Area_View"
+        },
         "apple": {
-                "name": "Apple Store/ Sports MBD",
+                "name": "Apple Store",
                 "image": "apple"
         },
         "skincare": {
-                "name": "Women's Skincare",
+                "name": "Women Skincare",
                 "image": "skincare"
         },
         "cafe": {
@@ -15,39 +19,39 @@
                 "image": "cafe"
         },
         "pizza": {
-                "name": "Pizza Express",
+                "name": "Pizza Shop",
                 "image": "pizza"
         },
         "udd": {
-                "name": "Oud Store",
+                "name": "Oud",
                 "image": "udd"
         },
         "sunglass": {
-                "name": "Sunglass Store",
+                "name": "Sunglass",
                 "image": "sunglass"
         },
         "south": {
-                "name": "South Indian",
+                "name": "South Indian Resturant",
                 "image": "south"
         },
         "tea": {
-                "name": "Tea",
+                "name": "Tea hut",
                 "image": "tea"
         },
         "pan": {
-                "name": "Pan Area",
+                "name": "Pan Asian",
                 "image": "pan"
         },
         "north": {
-                "name": "North Indian",
+                "name": "North Indian Restaurant",
                 "image": "north"
         },
         "BG_8_Balcony": {
-                "name": "Apple Store/ Sports MBD — Balcony",
+                "name": "Apple Store — Balcony",
                 "image": "BG_8_Balcony"
         },
         "BG_9_Balcony": {
-                "name": "Women's Skincare — Balcony",
+                "name": "Women Skincare — Balcony",
                 "image": "BG_9_Balcony"
         },
         "BG_10_Balcony": {
@@ -55,31 +59,31 @@
                 "image": "BG_10_Balcony"
         },
         "BG_11_Balcony": {
-                "name": "Oud Store — Balcony",
+                "name": "Oud — Balcony",
                 "image": "BG_11_Balcony"
         },
         "BG_12_Balcony": {
-                "name": "Pizza Express — Balcony",
+                "name": "Pizza Shop — Balcony",
                 "image": "BG_12_Balcony"
         },
         "BG_13_Balcony": {
-                "name": "Sunglass Store — Balcony",
+                "name": "Sunglass — Balcony",
                 "image": "BG_13_Balcony"
         },
         "BG_14_Balcony": {
-                "name": "South Indian — Balcony",
+                "name": "South Indian Resturant — Balcony",
                 "image": "BG_14_Balcony"
         },
         "BG_15_Balcony": {
-                "name": "Tea — Balcony",
+                "name": "Tea hut — Balcony",
                 "image": "BG_15_Balcony"
         },
         "BG_16_Balcony": {
-                "name": "Pan Area — Balcony",
+                "name": "Pan Asian — Balcony",
                 "image": "BG_16_Balcony"
         },
         "BG_17_Balcony": {
-                "name": "North Indian — Balcony",
+                "name": "North Indian Restaurant — Balcony",
                 "image": "BG_17_Balcony"
         }
 };
@@ -93,7 +97,7 @@
     const balconyHotspots = {
         "apple": [
                 {
-                        "label": "360° — Apple Store/ Sports MBD — Balcony",
+                        "label": "360° — Apple Store — Balcony",
                         "target": "BG_8_Balcony",
                         "x": 10.0,
                         "y": 0.0,
@@ -102,7 +106,7 @@
         ],
         "skincare": [
                 {
-                        "label": "360° — Women's Skincare — Balcony",
+                        "label": "360° — Women Skincare — Balcony",
                         "target": "BG_9_Balcony",
                         "x": 0.0,
                         "y": 0.0,
@@ -120,7 +124,7 @@
         ],
         "pizza": [
                 {
-                        "label": "360° — Pizza Express — Balcony",
+                        "label": "360° — Pizza Shop — Balcony",
                         "target": "BG_12_Balcony",
                         "x": 0.0,
                         "y": 0.0,
@@ -129,7 +133,7 @@
         ],
         "udd": [
                 {
-                        "label": "360° — Oud Store — Balcony",
+                        "label": "360° — Oud — Balcony",
                         "target": "BG_11_Balcony",
                         "x": 180.0,
                         "y": 0.0,
@@ -138,7 +142,7 @@
         ],
         "sunglass": [
                 {
-                        "label": "360° — Sunglass Store — Balcony",
+                        "label": "360° — Sunglass — Balcony",
                         "target": "BG_13_Balcony",
                         "x": 0.0,
                         "y": 0.0,
@@ -147,7 +151,7 @@
         ],
         "south": [
                 {
-                        "label": "360° — South Indian — Balcony",
+                        "label": "360° — South Indian Resturant — Balcony",
                         "target": "BG_14_Balcony",
                         "x": 0.0,
                         "y": 0.0,
@@ -156,7 +160,7 @@
         ],
         "tea": [
                 {
-                        "label": "360° — Tea — Balcony",
+                        "label": "360° — Tea hut — Balcony",
                         "target": "BG_15_Balcony",
                         "x": 180.0,
                         "y": 0.0,
@@ -165,7 +169,7 @@
         ],
         "pan": [
                 {
-                        "label": "360° — Pan Area — Balcony",
+                        "label": "360° — Pan Asian — Balcony",
                         "target": "BG_16_Balcony",
                         "x": 0.0,
                         "y": 0.0,
@@ -174,7 +178,7 @@
         ],
         "north": [
                 {
-                        "label": "360° — North Indian — Balcony",
+                        "label": "360° — North Indian Restaurant — Balcony",
                         "target": "BG_17_Balcony",
                         "x": 0.0,
                         "y": 0.0,
@@ -183,7 +187,7 @@
         ],
         "BG_8_Balcony": [
                 {
-                        "label": "360° — Apple Store/ Sports MBD",
+                        "label": "360° — Apple Store",
                         "target": "apple",
                         "x": 0.0,
                         "y": 0.0,
@@ -192,7 +196,7 @@
         ],
         "BG_9_Balcony": [
                 {
-                        "label": "360° — Women's Skincare",
+                        "label": "360° — Women Skincare",
                         "target": "skincare",
                         "x": 0.0,
                         "y": 0.0,
@@ -210,7 +214,7 @@
         ],
         "BG_11_Balcony": [
                 {
-                        "label": "360° — Oud Store",
+                        "label": "360° — Oud",
                         "target": "udd",
                         "x": 3.3,
                         "y": 0.0,
@@ -219,7 +223,7 @@
         ],
         "BG_12_Balcony": [
                 {
-                        "label": "360° — Pizza Express",
+                        "label": "360° — Pizza Shop",
                         "target": "pizza",
                         "x": 5.0,
                         "y": 0.0,
@@ -228,7 +232,7 @@
         ],
         "BG_13_Balcony": [
                 {
-                        "label": "360° — Sunglass Store",
+                        "label": "360° — Sunglass",
                         "target": "sunglass",
                         "x": 0.0,
                         "y": 0.0,
@@ -237,7 +241,7 @@
         ],
         "BG_14_Balcony": [
                 {
-                        "label": "360° — South Indian",
+                        "label": "360° — South Indian Resturant",
                         "target": "south",
                         "x": 0.0,
                         "y": 0.0,
@@ -246,7 +250,7 @@
         ],
         "BG_15_Balcony": [
                 {
-                        "label": "360° — Tea",
+                        "label": "360° — Tea hut",
                         "target": "tea",
                         "x": -4.0,
                         "y": 0.0,
@@ -255,7 +259,7 @@
         ],
         "BG_16_Balcony": [
                 {
-                        "label": "360° — Pan Area",
+                        "label": "360° — Pan Asian",
                         "target": "pan",
                         "x": 0.0,
                         "y": 0.0,
@@ -264,7 +268,7 @@
         ],
         "BG_17_Balcony": [
                 {
-                        "label": "360° — North Indian",
+                        "label": "360° — North Indian Restaurant",
                         "target": "north",
                         "x": -6.0,
                         "y": 0.0,

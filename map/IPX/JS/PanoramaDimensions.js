@@ -43,7 +43,8 @@ window.panoramaDimensions = {
         "lingirie": "55 ft x 12 ft",
         "ethnic": "55 ft x 18 ft",
         "ethnic_1": "55 ft x 18 ft",
-        "western_2": "88′ 9″ x 18 ft"
+        "western_2": "88′ 9″ x 18 ft",
+        "women_wear_2": "88′ 9″ x 18 ft"
     },
     "Tower-B - 2": {
         "restaurant": "91 ft x 93 ft",

@@ -2,6 +2,10 @@
 (() => {
     'use strict';
     const scenes = {
+        "Sitting_Area_View": {
+            "name": "Sitting Area",
+            "image": "Sitting_Area_View"
+        },
         "ethnic": {
                 "name": "Ethnic Wear",
                 "image": "ethnic"
@@ -15,31 +19,35 @@
                 "image": "kids"
         },
         "lingirie": {
-                "name": "Lingirie",
+                "name": "Lingerie",
                 "image": "lingirie"
         },
         "salon": {
-                "name": "Saloon",
+                "name": "Mother Care / Salon",
                 "image": "salon"
         },
         "home": {
-                "name": "Home products",
+                "name": "Home Products",
                 "image": "home"
         },
         "western": {
-                "name": "Women Western Wear",
+                "name": "Women Wear Western",
                 "image": "western"
         },
         "western_1": {
-                "name": "Women Western Wear 2",
+                "name": "Women Wear Western 2",
                 "image": "western_1"
         },
         "western_2": {
-                "name": "Women Western Wear 3",
+                "name": "Women Wear",
+                "image": "western_2"
+        },
+        "women_wear_2": {
+                "name": "Women Wear 2",
                 "image": "western_2"
         },
         "B1_8_Balcony": {
-                "name": "Saloon — Balcony",
+                "name": "Mother Care / Salon — Balcony",
                 "image": "B1_8_Balcony"
         },
         "B1_9_Balcony": {
@@ -47,19 +55,19 @@
                 "image": "B1_9_Balcony"
         },
         "B1_10_Balcony": {
-                "name": "Women Western Wear — Balcony",
+                "name": "Women Wear Western — Balcony",
                 "image": "B1_10_Balcony"
         },
         "B1_11_Balcony": {
-                "name": "Women Western Wear 2 — Balcony",
+                "name": "Women Wear Western 2 — Balcony",
                 "image": "B1_11_Balcony"
         },
         "B1_12_Balcony": {
-                "name": "Home products — Balcony",
+                "name": "Home Products — Balcony",
                 "image": "B1_12_Balcony"
         },
         "B1_14_Balcony": {
-                "name": "Lingirie — Balcony",
+                "name": "Lingerie — Balcony",
                 "image": "B1_14_Balcony"
         },
         "B1_15_Balcony": {
@@ -71,11 +79,11 @@
                 "image": "B1_16_Balcony"
         },
         "B1_17_Balcony": {
-                "name": "Women Western Wear 3 — Balcony",
+                "name": "Women Wear — Balcony",
                 "image": "B1_17_Balcony"
         },
         "B1_18_Balcony": {
-                "name": "Women Western Wear 3 — Balcony",
+                "name": "Women Wear 2 — Balcony",
                 "image": "B1_18_Balcony"
         }
 };
@@ -116,7 +124,7 @@
         ],
         "lingirie": [
                 {
-                        "label": "360° — Lingirie — Balcony",
+                        "label": "360° — Lingerie — Balcony",
                         "target": "B1_14_Balcony",
                         "x": 0.0,
                         "y": 0.0,
@@ -125,7 +133,7 @@
         ],
         "salon": [
                 {
-                        "label": "360° — Saloon — Balcony",
+                        "label": "360° — Mother Care / Salon — Balcony",
                         "target": "B1_8_Balcony",
                         "x": 14.0,
                         "y": 5.0,
@@ -134,7 +142,7 @@
         ],
         "home": [
                 {
-                        "label": "360° — Home products — Balcony",
+                        "label": "360° — Home Products — Balcony",
                         "target": "B1_12_Balcony",
                         "x": 0.0,
                         "y": 0.0,
@@ -143,7 +151,7 @@
         ],
         "western": [
                 {
-                        "label": "360° — Women Western Wear — Balcony",
+                        "label": "360° — Women Wear Western — Balcony",
                         "target": "B1_10_Balcony",
                         "x": 0.0,
                         "y": 0.0,
@@ -152,7 +160,7 @@
         ],
         "western_1": [
                 {
-                        "label": "360° — Women Western Wear 2 — Balcony",
+                        "label": "360° — Women Wear Western 2 — Balcony",
                         "target": "B1_11_Balcony",
                         "x": 0.0,
                         "y": 0.0,
@@ -161,7 +169,16 @@
         ],
         "western_2": [
                 {
-                        "label": "360° — Women Western Wear 3 — Balcony",
+                        "label": "360° — Women Wear — Balcony",
+                        "target": "B1_17_Balcony",
+                        "x": 0.7989,
+                        "y": 0.0,
+                        "size": 282.27
+                }
+        ],
+        "women_wear_2": [
+                {
+                        "label": "360° — Women Wear 2 — Balcony",
                         "target": "B1_18_Balcony",
                         "x": 0.7989,
                         "y": 0.0,
@@ -170,7 +187,7 @@
         ],
         "B1_8_Balcony": [
                 {
-                        "label": "360° — Saloon",
+                        "label": "360° — Mother Care / Salon",
                         "target": "salon",
                         "x": 0.0,
                         "y": 0.0,
@@ -188,7 +205,7 @@
         ],
         "B1_10_Balcony": [
                 {
-                        "label": "360° — Women Western Wear",
+                        "label": "360° — Women Wear Western",
                         "target": "western",
                         "x": 0.0,
                         "y": 0.0,
@@ -197,7 +214,7 @@
         ],
         "B1_11_Balcony": [
                 {
-                        "label": "360° — Women Western Wear 2",
+                        "label": "360° — Women Wear Western 2",
                         "target": "western_1",
                         "x": 0.0,
                         "y": 0.0,
@@ -206,7 +223,7 @@
         ],
         "B1_12_Balcony": [
                 {
-                        "label": "360° — Home products",
+                        "label": "360° — Home Products",
                         "target": "home",
                         "x": -5.0,
                         "y": 0.0,
@@ -215,7 +232,7 @@
         ],
         "B1_14_Balcony": [
                 {
-                        "label": "360° — Lingirie",
+                        "label": "360° — Lingerie",
                         "target": "lingirie",
                         "x": 0.0,
                         "y": 0.0,
@@ -242,7 +259,7 @@
         ],
         "B1_17_Balcony": [
                 {
-                        "label": "360° — Women Western Wear 3",
+                        "label": "360° — Women Wear",
                         "target": "western_2",
                         "x": 0.0,
                         "y": 0.0,
@@ -251,8 +268,8 @@
         ],
         "B1_18_Balcony": [
                 {
-                        "label": "360° — Women Western Wear 3",
-                        "target": "western_2",
+                        "label": "360° — Women Wear 2",
+                        "target": "women_wear_2",
                         "x": 0.0,
                         "y": 0.0,
                         "size": 300.0
@@ -435,7 +452,7 @@
         document.getElementById('cardName').textContent = scenes[room].name;
         document.getElementById('roomInfoCard').classList.add('visible');
         // Balcony views belong to the same shop as their interior panorama.
-        const shopRoom = ({"B1_8_Balcony":"salon","B1_9_Balcony":"kids","B1_10_Balcony":"western","B1_11_Balcony":"western_1","B1_12_Balcony":"home","B1_14_Balcony":"lingirie","B1_15_Balcony":"ethnic","B1_16_Balcony":"ethnic_1","B1_17_Balcony":"western_2","B1_18_Balcony":"western_2"})[room] || room;
+        const shopRoom = ({"B1_8_Balcony":"salon","B1_9_Balcony":"kids","B1_10_Balcony":"western","B1_11_Balcony":"western_1","B1_12_Balcony":"home","B1_14_Balcony":"lingirie","B1_15_Balcony":"ethnic","B1_16_Balcony":"ethnic_1","B1_17_Balcony":"western_2","B1_18_Balcony":"women_wear_2"})[room] || room;
         for (const pill of pills) {
             const active = pill.dataset.room === shopRoom;
             pill.classList.toggle('active', active);

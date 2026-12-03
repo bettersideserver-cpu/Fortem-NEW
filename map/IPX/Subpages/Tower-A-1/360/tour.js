@@ -11,7 +11,7 @@
                 "image": "cosmetic"
         },
         "bags": {
-                "name": "Women Accessories",
+                "name": "Women Bags & Accessories",
                 "image": "bags"
         },
         "miniso": {
@@ -19,11 +19,11 @@
                 "image": "miniso"
         },
         "western": {
-                "name": "Women Western wear",
+                "name": "Retail Women 1",
                 "image": "western"
         },
         "western_1": {
-                "name": "Women Western wear2",
+                "name": "Retail Women 2",
                 "image": "western_1"
         },
         "A1_1_Balcony": {
@@ -35,11 +35,11 @@
                 "image": "A1_2_Balcony"
         },
         "A1_4_Balcony": {
-                "name": "Women Western wear — Balcony",
+                "name": "Retail Women 1 — Balcony",
                 "image": "A1_4_Balcony"
         },
         "A1_5_Balcony": {
-                "name": "Women Western wear2 — Balcony",
+                "name": "Retail Women 2 — Balcony",
                 "image": "A1_5_Balcony"
         },
         "A1_6_Balcony": {
@@ -47,7 +47,7 @@
                 "image": "A1_6_Balcony"
         },
         "A1_7_Balcony": {
-                "name": "Women Accessories — Balcony",
+                "name": "Women Bags & Accessories — Balcony",
                 "image": "A1_7_Balcony"
         }
 };
@@ -79,7 +79,7 @@
         ],
         "bags": [
                 {
-                        "label": "360° — Women Accessories — Balcony",
+                        "label": "360° — Women Bags & Accessories — Balcony",
                         "target": "A1_7_Balcony",
                         "x": 0.0,
                         "y": 0.0,
@@ -97,7 +97,7 @@
         ],
         "western": [
                 {
-                        "label": "360° — Women Western wear — Balcony",
+                        "label": "360° — Retail Women 1 — Balcony",
                         "target": "A1_4_Balcony",
                         "x": 0.0,
                         "y": 0.0,
@@ -106,7 +106,7 @@
         ],
         "western_1": [
                 {
-                        "label": "360° — Women Western wear2 — Balcony",
+                        "label": "360° — Retail Women 2 — Balcony",
                         "target": "A1_5_Balcony",
                         "x": 0.0,
                         "y": 0.0,
@@ -133,7 +133,7 @@
         ],
         "A1_4_Balcony": [
                 {
-                        "label": "360° — Women Western wear",
+                        "label": "360° — Retail Women 1",
                         "target": "western",
                         "x": 5.0,
                         "y": 0.0,
@@ -142,7 +142,7 @@
         ],
         "A1_5_Balcony": [
                 {
-                        "label": "360° — Women Western wear2",
+                        "label": "360° — Retail Women 2",
                         "target": "western_1",
                         "x":0.0,
                         "y": 0.0,
@@ -160,7 +160,7 @@
         ],
         "A1_7_Balcony": [
                 {
-                        "label": "360° — Women Accessories",
+                        "label": "360° — Women Bags & Accessories",
                         "target": "bags",
                         "x": 0.0,
                         "y": 0.0,

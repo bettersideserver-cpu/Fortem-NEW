@@ -39,7 +39,7 @@ window.panoramaDimensions = {
         "kids": "55 ft x 18 ft",
         "western": "55 ft x 18 ft",
         "western_1": "55 ft x 18 ft",
-        "home": "55 ft x 18 ft",
+        "home": "110 ft x 36 ft",
         "lingirie": "55 ft x 12 ft",
         "ethnic": "55 ft x 18 ft",
         "ethnic_1": "55 ft x 18 ft",

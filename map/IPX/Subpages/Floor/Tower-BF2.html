@@ -653,18 +653,15 @@
                     <g id="availableOffLayer">
 <path id="Restaurant"
       d="m632.72 950.06-.11 250.55 446.17-.05v74.22l421.72-.22v-324.5l-867.83-.74z"
-      class="st0"
-      data-page-link="../Tower-B - 2/360/Typical.html?room=restaurant" data-dimensions="91 ft x 93 ft" data-area="4180 sq ft" />
+      class="st0" data-dimensions="91 ft x 93 ft" data-area="4180 sq ft" />
 
 <path id="Restaurant 2"
       d="M1504.5 949.32v325.46l720.94-.15V949.74z"
-      class="st0"
-      data-page-link="../Tower-B - 2/360/Typical.html?room=restaurant_1" data-dimensions="55 ft x 72 ft" data-area="3690 sq ft" />
+      class="st0" data-dimensions="55 ft x 72 ft" data-area="3690 sq ft" />
 
 <path id="Game Zone"
       d="M2410.11 713.6v40h-29.58v135.11h-67.84v385.78l806.23-.23 1.33-560.66z"
-      class="st0"
-      data-page-link="../Tower-B - 2/360/Typical.html?room=game" data-dimensions="88'9 ft x 90 ft" data-area="8000 sq ft" />
+      class="st0" data-dimensions="88'9 ft x 90 ft" data-area="8000 sq ft" />
                         <!-- <path id="1 Lobby" d="m1259.2 3094.4-35.5 90.7V3296h97.9v166.2h331.7v-367.8z" class="st0"
                             data-page-link="../Tower-B - 2/360/Typical.html?room=lobby" />
                         <path id="1 Balcony 2" d="M1320.7 3474.8v126.6H1655l-1.7-126.6z" class="st0" />
@@ -828,36 +825,7 @@ if (closeCard) {
 
 
 
-    <script>
-        window.addEventListener('DOMContentLoaded', () => {
-            const detailsBox = document.getElementById('details');
-            if (detailsBox) detailsBox.innerHTML = ``;
-            const paths = document.querySelectorAll('.Cutout path');
 
-            const currentFloor = '3';
-
-            paths.forEach(path => {
-                // Appartment 1 and Appartment 2 are reserved for the existing unit system.
-                const id = String(path.id || '').replace(/\s+/g, ' ').trim().toLowerCase();
-                if (id === 'appartment 1' || id === 'appartment 2') return;
-
-                // Assign page links to other SVG paths with data-page-link.
-                const link = path.getAttribute('data-page-link');
-                if (!link) return;
-
-                path.addEventListener('click', function (e) {
-                    e.preventDefault();
-                    e.stopPropagation();
-                    const url = new URL(link, window.location.href);
-                    url.searchParams.set('tower', 'B');
-                    url.searchParams.set('floor', currentFloor);
-                    const unitMatch = String(path.id || '').trim().match(/^([12])\b/);
-                    if (unitMatch) url.searchParams.set('unit', unitMatch[1]);
-                    window.location.href = url.href;
-                });
-            });
-        });
-    </script>
 
     <script>
         // Mobile drag-to-pan (horizontal only)
@@ -1017,83 +985,7 @@ if (closeCard) {
         })();
     </script>
 
-    <!-- INFO BOX injected & managed by JS at end of body (mobile only) -->
-    <script>
-        (function () {
-            function isMobile() {
-                var touch = ('ontouchstart' in window) || navigator.maxTouchPoints > 0;
-                var smallScreen = Math.min(screen.width, screen.height) <= 820;
-                var coarse = window.matchMedia && window.matchMedia('(pointer: coarse)').matches;
-                return (touch && (smallScreen || coarse)) || window.innerWidth <= 600;
-            }
-            function buildBox() {
-                var box = document.getElementById('infoBox');
-                if (!box) {
-                    box = document.createElement('div');
-                    box.id = 'infoBox';
-                    box.innerHTML = '<strong>Penthouse</strong> &nbsp;|&nbsp; Total Area: 2,595.24 sq ft<br><strong>Terrace</strong> &nbsp;|&nbsp; Total Area: 1,392.56 sq ft';
-                    document.body.appendChild(box);
-                }
-                if (document.body.lastElementChild !== box) document.body.appendChild(box);
-                applyStyle(box);
-                return box;
-            }
-            function applyStyle(box) {
-                var show = isMobile();
-                var css = {
-                    'position': 'fixed',
-                    'top': '38%',
-                    'left': '50%',
-                    'transform': 'translate(-50%, -50%)',
-                    'margin': '0',
 
-                    'width': 'max-content',
-                    'max-width': '86vw',
-                    'z-index': '2147483647',
-
-                    'background': 'rgba(255,255,255,0.92)',
-                    'backdrop-filter': 'blur(16px)',
-                    '-webkit-backdrop-filter': 'blur(16px)',
-
-                    'padding': '7px 14px',
-
-                    'border-radius': '18px',
-
-                    'font-family': 'sans-serif',
-
-                    'border': '1px solid rgba(255,255,255,0.6)',
-
-                    'box-shadow': '0 10px 40px rgba(0,0,0,0.3)',
-
-                    'white-space': 'nowrap',
-
-                    'pointer-events': 'none',
-
-                    'text-align': 'center',
-
-                    'font-size': '12px',
-
-                    'color': '#111',
-
-                    'font-weight': '500',
-
-                    'line-height': '1.3',
-
-                    'visibility': show ? 'visible' : 'hidden',
-                    'opacity': show ? '1' : '0',
-                    'display': show ? 'block' : 'none'
-                };
-                for (var k in css) box.style.setProperty(k, css[k], 'important');
-            }
-            function tick() { buildBox(); }
-            if (document.readyState === 'loading') {
-                document.addEventListener('DOMContentLoaded', tick);
-            } else { tick(); }
-            window.addEventListener('load', tick);
-            window.addEventListener('resize', tick);
-            var n = 0, iv = setInterval(function () { tick(); if (++n > 20) clearInterval(iv); }, 250);
-        })();
-    </script>
 
     <script>
         // Force fresh reload when user navigates back (fixes SVG re-selection)

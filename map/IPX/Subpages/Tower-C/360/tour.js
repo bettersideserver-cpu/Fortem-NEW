@@ -2,6 +2,31 @@
 (() => {
     'use strict';
     const scenes = {
+
+        "CG_19_Balcony_2": {
+            "name": "Fine Dine 2 — Balcony — Second angle",
+            "image": "CG_19_Balcony_2"
+        },
+
+        "CG_20_Balcony_2": {
+            "name": "Fine-Dine — Balcony — Second angle",
+            "image": "CG_20_Balcony_2"
+        },
+
+        "CG_21_Balcony_2": {
+            "name": "Street Food — Balcony — Second angle",
+            "image": "CG_21_Balcony_2"
+        },
+
+        "CG_22_Balcony_2": {
+            "name": "Italian — Balcony — Second angle",
+            "image": "CG_22_Balcony_2"
+        },
+
+        "CG_23_Balcony_2": {
+            "name": "Desserts — Balcony — Second angle",
+            "image": "CG_23_Balcony_2"
+        },
         "cafe": {
                 "name": "Cafe",
                 "image": "cafe"
@@ -67,6 +92,56 @@
     // x=0, y=0 is centre. Larger size makes a larger icon (default 300).
     // #360- links are placeholders until you replace them.
     const balconyHotspots = {
+
+        "CG_19_Balcony_2": [
+            {
+                "label": "360° — Fine Dine 2",
+                "target": "fine_1",
+                "x": 0,
+                "y": 0,
+                "size": 300
+            }
+        ],
+
+        "CG_20_Balcony_2": [
+            {
+                "label": "360° — Fine-Dine",
+                "target": "fine",
+                "x": 0,
+                "y": 0,
+                "size": 300
+            }
+        ],
+
+        "CG_21_Balcony_2": [
+            {
+                "label": "360° — Street Food",
+                "target": "street",
+                "x": 4,
+                "y": 0,
+                "size": 300
+            }
+        ],
+
+        "CG_22_Balcony_2": [
+            {
+                "label": "360° — Italian",
+                "target": "italian",
+                "x": 5,
+                "y": 0,
+                "size": 300
+            }
+        ],
+
+        "CG_23_Balcony_2": [
+            {
+                "label": "360° — Desserts",
+                "target": "dessert",
+                "x": -5,
+                "y": 0,
+                "size": 300
+            }
+        ],
         "cafe": [
                 {
                         "label": "360° — Cafe — Balcony",
@@ -149,49 +224,49 @@
                 }
         ],
         "CG_23_Balcony": [
-                {
-                        "label": "360° — Desserts",
-                        "target": "dessert",
-                        "x": -5.0,
-                        "y": 0.0,
-                        "size": 300.0
-                }
+            {
+                "label": "360° — Next balcony angle",
+                "target": "CG_23_Balcony_2",
+                "x": -5,
+                "y": 0,
+                "size": 300
+            }
         ],
         "CG_22_Balcony": [
-                {
-                        "label": "360° — Italian",
-                        "target": "italian",
-                        "x": 5.0,
-                        "y": 0.0,
-                        "size": 300.0
-                }
+            {
+                "label": "360° — Next balcony angle",
+                "target": "CG_22_Balcony_2",
+                "x": 5,
+                "y": 0,
+                "size": 300
+            }
         ],
         "CG_21_Balcony": [
-                {
-                        "label": "360° — Street Food",
-                        "target": "street",
-                        "x": 4.0,
-                        "y": 0.0,
-                        "size": 300.0
-                }
+            {
+                "label": "360° — Next balcony angle",
+                "target": "CG_21_Balcony_2",
+                "x": 4,
+                "y": 0,
+                "size": 300
+            }
         ],
         "CG_20_Balcony": [
-                {
-                        "label": "360° — Fine-Dine",
-                        "target": "fine",
-                        "x": 0.0,
-                        "y": 0.0,
-                        "size": 300.0
-                }
+            {
+                "label": "360° — Next balcony angle",
+                "target": "CG_20_Balcony_2",
+                "x": 0,
+                "y": 0,
+                "size": 300
+            }
         ],
         "CG_19_Balcony": [
-                {
-                        "label": "360° — Fine Dine 2",
-                        "target": "fine_1",
-                        "x": 0.0,
-                        "y": 0.0,
-                        "size": 300.0
-                }
+            {
+                "label": "360° — Next balcony angle",
+                "target": "CG_19_Balcony_2",
+                "x": 0,
+                "y": 0,
+                "size": 300
+            }
         ]
 };
     // STARTING CAMERA for each interior and balcony (angles in degrees).
@@ -199,6 +274,36 @@
     // fov: smaller = zoom in, larger = zoom out (30..120; default 100).
     // These settings apply whenever the scene opens; hotspot positions stay independent.
     const cameraViews = {
+
+        "CG_19_Balcony_2": {
+            "x": 0,
+            "y": 0,
+            "fov": 100
+        },
+
+        "CG_20_Balcony_2": {
+            "x": 0,
+            "y": 0,
+            "fov": 100
+        },
+
+        "CG_21_Balcony_2": {
+            "x": 0,
+            "y": 0,
+            "fov": 100
+        },
+
+        "CG_22_Balcony_2": {
+            "x": 0,
+            "y": 0,
+            "fov": 100
+        },
+
+        "CG_23_Balcony_2": {
+            "x": 0,
+            "y": 0,
+            "fov": 100
+        },
         cafe: { x: 0, y: 0, fov: 100 },
         bakery: { x: 0, y: 0, fov: 100 },
         dessert: { x: 0, y: 0, fov: 100 },
@@ -307,25 +412,32 @@
     const hotspotIcon = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(
         '<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"><circle cx="64" cy="64" r="59" fill="#2F4539" stroke="#d9c89f" stroke-width="3"/><text x="64" y="68" text-anchor="middle" font-family="Arial,sans-serif" font-weight="bold" font-size="34" fill="white">360°</text><path d="M35 84 Q64 105 93 84 M84 84 H93 V93" fill="none" stroke="#d9c89f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>'
     );
+    const groundHotspotIcon = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(
+        '<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"><ellipse cx="64" cy="78" rx="53" ry="27" fill="#18372ed9" stroke="#fff" stroke-width="6"/><ellipse cx="64" cy="78" rx="37" ry="18" fill="#ffffff40"/><path d="M43 80 L64 62 L85 80 M64 64 V94" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg>'
+    );
     const roomMarkers = new Map();
     for (const [room, hotspots] of Object.entries(balconyHotspots)) {
         const markers = [];
         roomMarkers.set(room, markers);
         for (const { label, target, href, x = 0, y = 0, size = 300 } of hotspots) {
             if (!href && !hasScene(target)) continue;
-            const hotspot = new PANOLENS.Infospot(size, hotspotIcon);
+            const groundHotspot = Boolean(target?.endsWith('_Balcony_2'));
+            const hotspot = new PANOLENS.Infospot(size, groundHotspot ? groundHotspotIcon : hotspotIcon);
             const horizontal = x * Math.PI / 180;
-            const vertical = Math.max(-89, Math.min(89, y)) * Math.PI / 180;
+            const vertical = Math.max(-89, Math.min(89, groundHotspot ? -28 : y)) * Math.PI / 180;
             const radius = 5000;
             hotspot.position.set(
                 radius * Math.cos(vertical) * Math.cos(horizontal),
                 radius * Math.sin(vertical),
                 radius * Math.cos(vertical) * Math.sin(horizontal)
             );
-            hotspot.addHoverText(label);
+            hotspot.addHoverText(groundHotspot ? label.replace(/^360°\s*—\s*/, '') : label);
             hotspot.addEventListener('click', () => {
                 if (href) { if (!href.startsWith('#360-')) location.href = href; }
                 else goToRoom(target);
+            });
+            window.applyHotspotPosition?.(room, target, markers.length, hotspot, {
+                x, y: groundHotspot ? -28 : y, size
             });
             markers.push(hotspot);
         }
@@ -365,7 +477,7 @@
         document.getElementById('cardName').textContent = scenes[room].name;
         document.getElementById('roomInfoCard').classList.add('visible');
         // Balcony views belong to the same shop as their interior panorama.
-        const shopRoom = ({"CG_25_Balcony":"cafe","CG_24_Balcony":"bakery","CG_23_Balcony":"dessert","CG_22_Balcony":"italian","CG_21_Balcony":"street","CG_20_Balcony":"fine","CG_19_Balcony":"fine_1"})[room] || room;
+        const shopRoom = ({"CG_25_Balcony":"cafe","CG_24_Balcony":"bakery","CG_23_Balcony":"dessert","CG_22_Balcony":"italian","CG_21_Balcony":"street","CG_20_Balcony":"fine","CG_19_Balcony":"fine_1","CG_19_Balcony_2":"fine_1","CG_20_Balcony_2":"fine","CG_21_Balcony_2":"street","CG_22_Balcony_2":"italian","CG_23_Balcony_2":"dessert"})[room] || room;
         for (const pill of pills) {
             const active = pill.dataset.room === shopRoom;
             pill.classList.toggle('active', active);

@@ -2,6 +2,26 @@
 (() => {
     'use strict';
     const scenes = {
+
+        "AG_4_Balcony_2": {
+            "name": "AG_4_Balcony — Second angle",
+            "image": "AG_4_Balcony_2"
+        },
+
+        "AG_5_Balcony_2": {
+            "name": "AG_5_Balcony — Second angle",
+            "image": "AG_5_Balcony_2"
+        },
+
+        "AG_6_Balcony_2": {
+            "name": "AG_6_Balcony — Second angle",
+            "image": "AG_6_Balcony_2"
+        },
+
+        "AG_7_Balcony_2": {
+            "name": "AG_7_Balcony — Second angle",
+            "image": "AG_7_Balcony_2"
+        },
         restaurant: { name: 'restaurant', image: 'restaurant' },
         cosmetic: { name: 'cosmetic', image: 'cosmetic' },
         men_1: { name: 'men_1', image: 'men_1' },
@@ -13,7 +33,6 @@
 
 
         AG_1_Balcony: { name: 'AG_1_Balcony', image: 'AG_1_Balcony' },
-        AG_1_Balcony_2: { name: 'AG_1_Balcony_2', image: 'AG_1_Balcony_2', jpgOnly: true },
         AG_2_Balcony: { name: 'AG_2_Balcony', image: 'AG_2_Balcony' },
         AG_2_Balcony_2: { name: 'AG_2_Balcony_2', image: 'AG_2_Balcony_2', jpgOnly: true },
         AG_4_Balcony: { name: 'AG_4_Balcony', image: 'AG_4_Balcony' },
@@ -35,6 +54,46 @@
     // 'target' is the scene opened on click. No z setting is needed.
     // Add more objects to a scene's array for additional hotspots, or use [] for none.
     const balconyHotspots = {
+
+        "AG_4_Balcony_2": [
+            {
+                "label": "Enter Retail Men 1",
+                "target": "men_1",
+                "x": 0,
+                "y": 0,
+                "size": 300
+            }
+        ],
+
+        "AG_5_Balcony_2": [
+            {
+                "label": "Enter Retail Men 2",
+                "target": "men_2",
+                "x": 0,
+                "y": 0,
+                "size": 300
+            }
+        ],
+
+        "AG_6_Balcony_2": [
+            {
+                "label": "Enter Retail Women 1",
+                "target": "women_1",
+                "x": 10,
+                "y": 0,
+                "size": 300
+            }
+        ],
+
+        "AG_7_Balcony_2": [
+            {
+                "label": "Enter Retail Women 2",
+                "target": "women_2",
+                "x": 5,
+                "y": -4,
+                "size": 300
+            }
+        ],
         // Each button has its own x, y and size.
         restaurant: [{ label: '360° — Anchor Restaurant balcony', target: 'AG_1_Balcony', x: 350, y: 0, size: 474.34 }],
         cosmetic: [{ label: '360° — Cosmetic-Hub balcony', target: 'AG_2_Balcony', x: 356, y: 0, size: 300 }],
@@ -42,20 +101,43 @@
         men_2: [{ label: '360° — Retail Men 2 balcony', target: 'AG_5_Balcony', x: 0, y: 0, size: 300 }],
         women_1: [{ label: '360° — Retail Women 1 balcony', target: 'AG_6_Balcony', x: 0, y: 0, size: 300 }],
         women_2: [{ label: '360° — Retail Women 2 balcony', target: 'AG_7_Balcony', x: 0, y: 0, size: 300 }],
-        AG_1_Balcony_2: [{ label: 'Enter Anchor Restaurant', target: 'restaurant', x: 0, y: 0, size: 300 }],
-        AG_1_Balcony: [{ label: '360° — Anchor Restaurant balcony', target: 'AG_1_Balcony_2', x: 0, y: 0, size: 300 }],
+        AG_1_Balcony: [{ label: 'Enter Anchor Restaurant', target: 'restaurant', x: 0, y: 0, size: 300 }],
         AG_2_Balcony: [{ label: '360° — Cosmetic-Hub balcony', target: 'AG_2_Balcony_2', x: 0, y: 0, size: 300 }],
         AG_2_Balcony_2: [{ label: 'Enter Cosmetic-Hub', target: 'cosmetic', x: 0, y: 0, size: 300 }],
-        AG_4_Balcony: [{ label: 'Enter Retail Men 1', target: 'men_1', x: 0, y: 0, size: 300 }],
-        AG_5_Balcony: [{ label: 'Enter Retail Men 2', target: 'men_2', x: 0, y: 0, size: 300 }],
-        AG_6_Balcony: [{ label: 'Enter Retail Women 1', target: 'women_1', x: 10, y: 0, size: 300 }],
-        AG_7_Balcony: [{ label: 'Enter Retail Women 2', target: 'women_2', x: 5, y: -4, size: 300 }]
+        AG_4_Balcony: [{"label":"360° — Next balcony angle","target":"AG_4_Balcony_2","x":0,"y":0,"size":300}],
+        AG_5_Balcony: [{"label":"360° — Next balcony angle","target":"AG_5_Balcony_2","x":0,"y":0,"size":300}],
+        AG_6_Balcony: [{"label":"360° — Next balcony angle","target":"AG_6_Balcony_2","x":10,"y":0,"size":300}],
+        AG_7_Balcony: [{"label":"360° — Next balcony angle","target":"AG_7_Balcony_2","x":5,"y":-4,"size":300}]
     };
     // STARTING CAMERA for each interior and balcony (angles in degrees).
     // x: +right / -left. y: +up / -down. 0,0 faces the original direction.
     // fov: smaller = zoom in, larger = zoom out (30..120; default 100).
     // These settings apply whenever the scene opens; hotspot positions stay independent.
     const cameraViews = {
+
+        "AG_4_Balcony_2": {
+            "x": 0,
+            "y": 0,
+            "fov": 76
+        },
+
+        "AG_5_Balcony_2": {
+            "x": 0,
+            "y": 0,
+            "fov": 76
+        },
+
+        "AG_6_Balcony_2": {
+            "x": 0,
+            "y": 0,
+            "fov": 76
+        },
+
+        "AG_7_Balcony_2": {
+            "x": 0,
+            "y": 0,
+            "fov": 76
+        },
         restaurant: { x: 0, y: 0, fov: 100 },
         cosmetic: { x: 0, y: 0, fov: 100 },
         men_1: { x: 0, y: 0, fov: 100 },
@@ -63,7 +145,6 @@
         women_1: { x: 0, y: 0, fov: 100 },
         women_2: { x: 0, y: 0, fov: 100 },
         AG_1_Balcony: { x: 0, y: 0, fov: 100 },
-        AG_1_Balcony_2: { x: 0, y: 0, fov: 76 },
         AG_2_Balcony: { x: 0, y: 0, fov: 76 },
         AG_2_Balcony_2: { x: 0, y: 0, fov: 76 },
         AG_4_Balcony: { x: 0, y: 0, fov: 76 },
@@ -164,24 +245,31 @@
     const hotspotIcon = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(
         '<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"><circle cx="64" cy="64" r="59" fill="#2F4539" stroke="#d9c89f" stroke-width="3"/><text x="64" y="68" text-anchor="middle" font-family="Arial,sans-serif" font-weight="bold" font-size="34" fill="white">360°</text><path d="M35 84 Q64 105 93 84 M84 84 H93 V93" fill="none" stroke="#d9c89f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>'
     );
+    const groundHotspotIcon = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(
+        '<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"><ellipse cx="64" cy="78" rx="53" ry="27" fill="#18372ed9" stroke="#fff" stroke-width="6"/><ellipse cx="64" cy="78" rx="37" ry="18" fill="#ffffff40"/><path d="M43 80 L64 62 L85 80 M64 64 V94" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg>'
+    );
     const roomMarkers = new Map();
     for (const [room, hotspots] of Object.entries(balconyHotspots)) {
         const markers = [];
         roomMarkers.set(room, markers);
         for (const { label, target, x = 0, y = 0, size = 300 } of hotspots) {
             if (!hasScene(target)) continue;
-            const hotspot = new PANOLENS.Infospot(size, hotspotIcon);
+            const groundHotspot = Boolean(target?.endsWith('_Balcony_2'));
+            const hotspot = new PANOLENS.Infospot(size, groundHotspot ? groundHotspotIcon : hotspotIcon);
             // Convert the two editable angles to a fixed-distance panorama position.
             const horizontal = x * Math.PI / 180;
-            const vertical = Math.max(-89, Math.min(89, y)) * Math.PI / 180;
+            const vertical = Math.max(-89, Math.min(89, groundHotspot ? -28 : y)) * Math.PI / 180;
             const radius = 5000;
             hotspot.position.set(
                 radius * Math.cos(vertical) * Math.cos(horizontal),
                 radius * Math.sin(vertical),
                 radius * Math.cos(vertical) * Math.sin(horizontal)
             );
-            hotspot.addHoverText(label);
+            hotspot.addHoverText(groundHotspot ? label.replace(/^360°\s*—\s*/, '') : label);
             hotspot.addEventListener('click', () => goToRoom(target));
+            window.applyHotspotPosition?.(room, target, markers.length, hotspot, {
+                x, y: groundHotspot ? -28 : y, size
+            });
             markers.push(hotspot);
         }
     }
@@ -220,12 +308,7 @@
         document.getElementById('cardName').textContent = scenes[room].name;
         document.getElementById('roomInfoCard').classList.add('visible');
         // Balcony views belong to the same shop as their interior panorama.
-        const shopRoom = ({
-            AG_1_Balcony: 'restaurant', AG_1_Balcony_2: 'restaurant',
-            AG_2_Balcony: 'cosmetic', AG_2_Balcony_2: 'cosmetic',
-            AG_4_Balcony: 'men_1', AG_5_Balcony: 'men_2',
-            AG_6_Balcony: 'women_1', AG_7_Balcony: 'women_2'
-        })[room] || room;
+        const shopRoom = ({"AG_1_Balcony":"restaurant","AG_2_Balcony":"cosmetic","AG_2_Balcony_2":"cosmetic","AG_4_Balcony":"men_1","AG_5_Balcony":"men_2","AG_6_Balcony":"women_1","AG_7_Balcony":"women_2","AG_4_Balcony_2":"men_1","AG_5_Balcony_2":"men_2","AG_6_Balcony_2":"women_1","AG_7_Balcony_2":"women_2"})[room] || room;
         for (const pill of pills) {
             const active = pill.dataset.room === shopRoom;
             pill.classList.toggle('active', active);
@@ -236,9 +319,7 @@
     }
     for (const pill of pills) pill.addEventListener('click', () => goToRoom(pill.dataset.room));
     const roomParam = params.get('room');
-    // Start Cosmetic-Hub visits on the balcony; the 360° hotspot enters the shop.
-    const requestedRoom = roomParam === 'restaurent' ? 'restaurant'
-        : roomParam === 'cosmetic' ? 'AG_2_Balcony'
+    const requestedRoom = roomParam === 'restaurent' || roomParam === 'AG_1_Balcony_2' ? 'restaurant'
         : roomParam;
     const startRoom = document.body.dataset.startRoom;
     goToRoom(hasScene(requestedRoom) ? requestedRoom : hasScene(startRoom) ? startRoom : 'AG_2_Balcony');

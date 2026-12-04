@@ -2,6 +2,46 @@
 (() => {
     'use strict';
     const scenes = {
+
+        "BG_10_Balcony_2": {
+            "name": "Cafe — Balcony — Second angle",
+            "image": "BG_10_Balcony_2"
+        },
+
+        "BG_12_Balcony_2": {
+            "name": "Pizza Shop — Balcony — Second angle",
+            "image": "BG_12_Balcony_2"
+        },
+
+        "BG_14_Balcony_2": {
+            "name": "South Indian Resturant — Balcony — Second angle",
+            "image": "BG_14_Balcony_2"
+        },
+
+        "BG_15_Balcony_2": {
+            "name": "Tea hut — Balcony — Second angle",
+            "image": "BG_15_Balcony_2"
+        },
+
+        "BG_16_Balcony_2": {
+            "name": "Pan Asian — Balcony — Second angle",
+            "image": "BG_16_Balcony_2"
+        },
+
+        "BG_17_Balcony_2": {
+            "name": "North Indian Restaurant — Balcony — Second angle",
+            "image": "BG_17_Balcony_2"
+        },
+
+        "BG_8_Balcony_2": {
+            "name": "Apple Store — Balcony — Second angle",
+            "image": "BG_8_Balcony_2"
+        },
+
+        "BG_9_Balcony_2": {
+            "name": "Women Skincare — Balcony — Second angle",
+            "image": "BG_9_Balcony_2"
+        },
         "Sitting_Area_View": {
             "name": "Sitting Area",
             "image": "Sitting_Area_View"
@@ -95,6 +135,86 @@
     // x=0, y=0 is centre. Larger size makes a larger icon (default 300).
     // #360- links are placeholders until you replace them.
     const balconyHotspots = {
+
+        "BG_10_Balcony_2": [
+            {
+                "label": "360° — Cafe",
+                "target": "cafe",
+                "x": 5,
+                "y": 0,
+                "size": 300
+            }
+        ],
+
+        "BG_12_Balcony_2": [
+            {
+                "label": "360° — Pizza Shop",
+                "target": "pizza",
+                "x": 5,
+                "y": 0,
+                "size": 300
+            }
+        ],
+
+        "BG_14_Balcony_2": [
+            {
+                "label": "360° — South Indian Resturant",
+                "target": "south",
+                "x": 0,
+                "y": 0,
+                "size": 300
+            }
+        ],
+
+        "BG_15_Balcony_2": [
+            {
+                "label": "360° — Tea hut",
+                "target": "tea",
+                "x": -4,
+                "y": 0,
+                "size": 300
+            }
+        ],
+
+        "BG_16_Balcony_2": [
+            {
+                "label": "360° — Pan Asian",
+                "target": "pan",
+                "x": 0,
+                "y": 0,
+                "size": 300
+            }
+        ],
+
+        "BG_17_Balcony_2": [
+            {
+                "label": "360° — North Indian Restaurant",
+                "target": "north",
+                "x": -6,
+                "y": 0,
+                "size": 300
+            }
+        ],
+
+        "BG_8_Balcony_2": [
+            {
+                "label": "360° — Apple Store",
+                "target": "apple",
+                "x": 0,
+                "y": 0,
+                "size": 300
+            }
+        ],
+
+        "BG_9_Balcony_2": [
+            {
+                "label": "360° — Women Skincare",
+                "target": "skincare",
+                "x": 0,
+                "y": 0,
+                "size": 300
+            }
+        ],
         "apple": [
                 {
                         "label": "360° — Apple Store — Balcony",
@@ -186,31 +306,31 @@
                 }
         ],
         "BG_8_Balcony": [
-                {
-                        "label": "360° — Apple Store",
-                        "target": "apple",
-                        "x": 0.0,
-                        "y": 0.0,
-                        "size": 300.0
-                }
+            {
+                "label": "360° — Next balcony angle",
+                "target": "BG_8_Balcony_2",
+                "x": 0,
+                "y": 0,
+                "size": 300
+            }
         ],
         "BG_9_Balcony": [
-                {
-                        "label": "360° — Women Skincare",
-                        "target": "skincare",
-                        "x": 0.0,
-                        "y": 0.0,
-                        "size": 300.0
-                }
+            {
+                "label": "360° — Next balcony angle",
+                "target": "BG_9_Balcony_2",
+                "x": 0,
+                "y": 0,
+                "size": 300
+            }
         ],
         "BG_10_Balcony": [
-                {
-                        "label": "360° — Cafe",
-                        "target": "cafe",
-                        "x": 5.0,
-                        "y": 0.0,
-                        "size": 300.0
-                }
+            {
+                "label": "360° — Next balcony angle",
+                "target": "BG_10_Balcony_2",
+                "x": 5,
+                "y": 0,
+                "size": 300
+            }
         ],
         "BG_11_Balcony": [
                 {
@@ -222,13 +342,13 @@
                 }
         ],
         "BG_12_Balcony": [
-                {
-                        "label": "360° — Pizza Shop",
-                        "target": "pizza",
-                        "x": 5.0,
-                        "y": 0.0,
-                        "size": 300.0
-                }
+            {
+                "label": "360° — Next balcony angle",
+                "target": "BG_12_Balcony_2",
+                "x": 5,
+                "y": 0,
+                "size": 300
+            }
         ],
         "BG_13_Balcony": [
                 {
@@ -240,40 +360,40 @@
                 }
         ],
         "BG_14_Balcony": [
-                {
-                        "label": "360° — South Indian Resturant",
-                        "target": "south",
-                        "x": 0.0,
-                        "y": 0.0,
-                        "size": 300.0
-                }
+            {
+                "label": "360° — Next balcony angle",
+                "target": "BG_14_Balcony_2",
+                "x": 0,
+                "y": 0,
+                "size": 300
+            }
         ],
         "BG_15_Balcony": [
-                {
-                        "label": "360° — Tea hut",
-                        "target": "tea",
-                        "x": -4.0,
-                        "y": 0.0,
-                        "size": 300.0
-                }
+            {
+                "label": "360° — Next balcony angle",
+                "target": "BG_15_Balcony_2",
+                "x": -4,
+                "y": 0,
+                "size": 300
+            }
         ],
         "BG_16_Balcony": [
-                {
-                        "label": "360° — Pan Asian",
-                        "target": "pan",
-                        "x": 0.0,
-                        "y": 0.0,
-                        "size": 300.0
-                }
+            {
+                "label": "360° — Next balcony angle",
+                "target": "BG_16_Balcony_2",
+                "x": 0,
+                "y": 0,
+                "size": 300
+            }
         ],
         "BG_17_Balcony": [
-                {
-                        "label": "360° — North Indian Restaurant",
-                        "target": "north",
-                        "x": -6.0,
-                        "y": 0.0,
-                        "size": 300.0
-                }
+            {
+                "label": "360° — Next balcony angle",
+                "target": "BG_17_Balcony_2",
+                "x": -6,
+                "y": 0,
+                "size": 300
+            }
         ]
 };
     // STARTING CAMERA for each interior and balcony (angles in degrees).
@@ -281,6 +401,54 @@
     // fov: smaller = zoom in, larger = zoom out (30..120; default 100).
     // These settings apply whenever the scene opens; hotspot positions stay independent.
     const cameraViews = {
+
+        "BG_10_Balcony_2": {
+            "x": 0,
+            "y": 0,
+            "fov": 76
+        },
+
+        "BG_12_Balcony_2": {
+            "x": 0,
+            "y": 0,
+            "fov": 76
+        },
+
+        "BG_14_Balcony_2": {
+            "x": 0,
+            "y": 0,
+            "fov": 76
+        },
+
+        "BG_15_Balcony_2": {
+            "x": 0,
+            "y": 0,
+            "fov": 76
+        },
+
+        "BG_16_Balcony_2": {
+            "x": 0,
+            "y": 0,
+            "fov": 76
+        },
+
+        "BG_17_Balcony_2": {
+            "x": 0,
+            "y": 0,
+            "fov": 76
+        },
+
+        "BG_8_Balcony_2": {
+            "x": 0,
+            "y": 0,
+            "fov": 76
+        },
+
+        "BG_9_Balcony_2": {
+            "x": 0,
+            "y": 0,
+            "fov": 76
+        },
         apple: { x: 0, y: 0, fov: 100 },
         skincare: { x: 0, y: 0, fov: 100 },
         cafe: { x: 0, y: 0, fov: 100 },
@@ -395,25 +563,32 @@
     const hotspotIcon = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(
         '<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"><circle cx="64" cy="64" r="59" fill="#2F4539" stroke="#d9c89f" stroke-width="3"/><text x="64" y="68" text-anchor="middle" font-family="Arial,sans-serif" font-weight="bold" font-size="34" fill="white">360°</text><path d="M35 84 Q64 105 93 84 M84 84 H93 V93" fill="none" stroke="#d9c89f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>'
     );
+    const groundHotspotIcon = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(
+        '<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"><ellipse cx="64" cy="78" rx="53" ry="27" fill="#18372ed9" stroke="#fff" stroke-width="6"/><ellipse cx="64" cy="78" rx="37" ry="18" fill="#ffffff40"/><path d="M43 80 L64 62 L85 80 M64 64 V94" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg>'
+    );
     const roomMarkers = new Map();
     for (const [room, hotspots] of Object.entries(balconyHotspots)) {
         const markers = [];
         roomMarkers.set(room, markers);
         for (const { label, target, href, x = 0, y = 0, size = 300 } of hotspots) {
             if (!href && !hasScene(target)) continue;
-            const hotspot = new PANOLENS.Infospot(size, hotspotIcon);
+            const groundHotspot = Boolean(target?.endsWith('_Balcony_2'));
+            const hotspot = new PANOLENS.Infospot(size, groundHotspot ? groundHotspotIcon : hotspotIcon);
             const horizontal = x * Math.PI / 180;
-            const vertical = Math.max(-89, Math.min(89, y)) * Math.PI / 180;
+            const vertical = Math.max(-89, Math.min(89, groundHotspot ? -28 : y)) * Math.PI / 180;
             const radius = 5000;
             hotspot.position.set(
                 radius * Math.cos(vertical) * Math.cos(horizontal),
                 radius * Math.sin(vertical),
                 radius * Math.cos(vertical) * Math.sin(horizontal)
             );
-            hotspot.addHoverText(label);
+            hotspot.addHoverText(groundHotspot ? label.replace(/^360°\s*—\s*/, '') : label);
             hotspot.addEventListener('click', () => {
                 if (href) { if (!href.startsWith('#360-')) location.href = href; }
                 else goToRoom(target);
+            });
+            window.applyHotspotPosition?.(room, target, markers.length, hotspot, {
+                x, y: groundHotspot ? -28 : y, size
             });
             markers.push(hotspot);
         }
@@ -453,7 +628,7 @@
         document.getElementById('cardName').textContent = scenes[room].name;
         document.getElementById('roomInfoCard').classList.add('visible');
         // Balcony views belong to the same shop as their interior panorama.
-        const shopRoom = ({"BG_8_Balcony":"apple","BG_9_Balcony":"skincare","BG_10_Balcony":"cafe","BG_11_Balcony":"udd","BG_12_Balcony":"pizza","BG_13_Balcony":"sunglass","BG_14_Balcony":"south","BG_15_Balcony":"tea","BG_16_Balcony":"pan","BG_17_Balcony":"north"})[room] || room;
+        const shopRoom = ({"BG_8_Balcony":"apple","BG_9_Balcony":"skincare","BG_10_Balcony":"cafe","BG_11_Balcony":"udd","BG_12_Balcony":"pizza","BG_13_Balcony":"sunglass","BG_14_Balcony":"south","BG_15_Balcony":"tea","BG_16_Balcony":"pan","BG_17_Balcony":"north","BG_10_Balcony_2":"cafe","BG_12_Balcony_2":"pizza","BG_14_Balcony_2":"south","BG_15_Balcony_2":"tea","BG_16_Balcony_2":"pan","BG_17_Balcony_2":"north","BG_8_Balcony_2":"apple","BG_9_Balcony_2":"skincare"})[room] || room;
         for (const pill of pills) {
             const active = pill.dataset.room === shopRoom;
             pill.classList.toggle('active', active);

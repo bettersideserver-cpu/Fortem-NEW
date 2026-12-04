@@ -144,7 +144,7 @@
         men_2: { x: 0, y: 0, fov: 100 },
         women_1: { x: 0, y: 0, fov: 100 },
         women_2: { x: 0, y: 0, fov: 100 },
-        AG_1_Balcony: { x: 0, y: 0, fov: 100 },
+        AG_1_Balcony: { x: 0, y: 0, fov: 80 },
         AG_2_Balcony: { x: 0, y: 0, fov: 76 },
         AG_2_Balcony_2: { x: 0, y: 0, fov: 76 },
         AG_4_Balcony: { x: 0, y: 0, fov: 76 },

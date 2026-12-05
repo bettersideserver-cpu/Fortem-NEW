@@ -8,11 +8,11 @@
             "imageDirectory": "../../Tower-B/360/images"
         },
         "restaurant": {
-                "name": "Restaurant",
+                "name": "restaurant",
                 "image": "restaurant"
         },
         "restaurant_1": {
-                "name": "Restaurant 2",
+                "name": "restaurant 2",
                 "image": "restaurant_1"
         },
         "game": {

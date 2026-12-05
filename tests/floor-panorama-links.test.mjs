@@ -5,7 +5,7 @@ import { JSDOM } from 'jsdom';
 import { runInNewContext } from 'node:vm';
 
 for (const tower of ['A', 'B', 'C']) {
-    test(`Tower ${tower}: shop shapes link to their balcony panoramas with floor context`, t => {
+    test(`Tower ${tower}: shop shapes link to their panoramas with floor context`, t => {
         for (const floor of [0, 1, 2]) {
             const file = new URL(`../map/IPX/Subpages/Floor/Tower-${tower}F${floor || ''}.html`, import.meta.url);
             const folder = `Tower-${tower}${floor ? (tower === 'A' ? '-' : ' - ') + floor : ''}`;
@@ -21,7 +21,7 @@ for (const tower of ['A', 'B', 'C']) {
             assert.doesNotMatch(readFileSync(file, 'utf8'), /<strong>Penthouse<\/strong>/);
             const hotspots = [...window.document.querySelectorAll('.Cutout path[data-dimensions]')]
                 .filter(shop => !/reserved/i.test(shop.id));
-            const expectedCounts = { A: [6, 6, 0], B: [10, 10, 0], C: [7, 0, 0] };
+            const expectedCounts = { A: [6, 6, 0], B: [10, 10, 3], C: [7, 0, 0] };
             assert.equal(hotspots.filter(shop => shop.closest('a[href]')).length, expectedCounts[tower][floor]);
             for (const hotspot of hotspots) {
                 const link = hotspot.closest('a[href]');
@@ -32,8 +32,13 @@ for (const tower of ['A', 'B', 'C']) {
                 assert.equal(target.searchParams.get('tower'), tower);
                 assert.equal(target.searchParams.get('floor'), String(floor + 1));
                 const room = target.searchParams.get('room');
-                assert.match(room, /_Balcony$/);
-                assert.ok(Object.hasOwn(scenes, room), `${hotspot.id} must open a defined balcony scene`);
+                if (tower === 'B' && floor === 2) {
+                    const interiors = { Restaurant: 'restaurant', 'Restaurant 2': 'restaurant_1', 'Game Zone': 'game' };
+                    assert.equal(room, interiors[hotspot.id]);
+                } else {
+                    assert.match(room, /_Balcony$/);
+                }
+                assert.ok(Object.hasOwn(scenes, room), `${hotspot.id} must open a defined panorama scene`);
                 if (/salon/i.test(hotspot.id)) assert.equal(room, 'B1_8_Balcony');
                 if (hotspot.id === 'Oud') assert.equal(room, 'BG_11_Balcony');
                 assert.ok(existsSync(new URL(`../${folder}/360/Typical.html`, file)));

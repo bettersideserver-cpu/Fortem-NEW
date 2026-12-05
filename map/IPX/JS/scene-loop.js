@@ -5,8 +5,10 @@
         if (document.hidden || cleanup) return;
         const img = document.getElementById('mainImage');
         const video = document.querySelector('video.scene-video');
-        if (!img || !video?.dataset.video) return;
-        const source = video.dataset.video;
+        if (!img || !video) return;
+        const nativeSource = video.querySelector?.('source[src]');
+        const source = video.dataset.video || nativeSource?.src;
+        if (!source) return;
         const report = state => document.dispatchEvent(new CustomEvent('scene:state', {
             detail: { state, source }
         }));
@@ -96,6 +98,12 @@
             hi.src = full;
         }
         try {
+            if (nativeSource) {
+                // Let the browser stream its first supported encoding.
+                video.load();
+                await play();
+                return;
+            }
             // A local page can play a neighboring MP4 directly through the media element.
             if (window.location?.protocol === 'file:') {
                 video.src = source;

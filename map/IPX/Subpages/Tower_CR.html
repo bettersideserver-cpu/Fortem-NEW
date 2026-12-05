@@ -2045,7 +2045,11 @@
         <div class="image-wrapper">
             <img id="mainImage" src="./../images/Thumbnail/Tower_C1.jpg" data-full="./../images/Tower_CR.jpg"
                 alt="Tower_2" fetchpriority="high" decoding="async" width="3840" height="5830" class="blur-up" />
-            <video class="scene-video" data-video="../videos/browser/Tower_CR.mp4?v=8472c70306db" muted playsinline preload="none" aria-hidden="true"></video>
+            <video class="scene-video" muted playsinline preload="none" aria-hidden="true">
+                <source src="../videos/browser/Tower_CR.mp4?v=4e76ea3709fe" type='video/mp4; codecs="hvc1, mp4a.40.2"'>
+                <source src="../videos/browser/Tower_CR_h264.mp4" type='video/mp4; codecs="avc1.64003D, mp4a.40.2"'>
+                <source src="../videos/browser/Tower_CR_1920h.mp4" type='video/mp4; codecs="avc1.640029"'>
+            </video>
             <div class="Cutout">
                 <svg viewBox="0 0 3840 5830" xmlns="http://www.w3.org/2000/svg">
                     <path id="Floor_1" data-name="Ground Floor" data-link="Floor/Tower-CF.html" floorNumber="01"
@@ -2311,7 +2315,7 @@
     <script src="./../JS/BackButton.js"></script>
     <script src="./../JS/FloorTIP.js"></script>
     <script src="./../JS/InspectDisable.js"></script>
-    <script src="./../JS/scene-loop.js?v=20261130-tower-playback"></script>
+    <script src="./../JS/scene-loop.js?v=cr-full-quality"></script>
 
     <script>
         // Hamburger Dropdown Menu

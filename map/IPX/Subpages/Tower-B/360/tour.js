@@ -282,7 +282,7 @@
                 {
                         "label": "360° — Tea hut — Balcony",
                         "target": "BG_15_Balcony",
-                        "x": 180.0,
+                        "x": -10.0,
                         "y": 0.0,
                         "size": 300.0
                 }
@@ -451,9 +451,9 @@
         },
         apple: { x: 0, y: 0, fov: 100 },
         skincare: { x: 0, y: 0, fov: 100 },
-        cafe: { x: 0, y: 0, fov: 100 },
+        cafe: { x: 165, y: 0, fov: 100 },
         pizza: { x: 0, y: 0, fov: 100 },
-        udd: { x: 0, y: 0, fov: 100 },
+        udd: { x: 175, y: 0, fov: 100 },
         sunglass: { x: 0, y: 0, fov: 100 },
         south: { x: 0, y: 0, fov: 100 },
         tea: { x: 0, y: 0, fov: 100 },

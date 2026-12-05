@@ -44,7 +44,7 @@
         },
         "women_wear_2": {
                 "name": "Women Wear 2",
-                "image": "western_2"
+                "image": "western_3"
         },
         "B1_8_Balcony": {
                 "name": "Mother Care / Salon — Balcony",
